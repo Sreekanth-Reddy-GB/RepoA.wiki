@@ -6,7 +6,9 @@
 - [Automation Tools](#automation-tools)
 
 # Version Control
-
+- Branching Strategy
+- Code Contribution
+- Code Review
 
 # Static Analysers
 
