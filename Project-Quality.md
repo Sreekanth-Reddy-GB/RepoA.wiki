@@ -13,8 +13,6 @@
 
 # Tracking and Reporting tools {#tracking-reporting}
 
-# Automation Tools]{#automation-tools}
-
 StackEdit stores your files in your browser, which means all your files are automatically saved locally and are accessible **offline!**
 
 ## Create files and folders
@@ -51,7 +49,7 @@ There are two types of synchronization and they can complement each other:
 	> Before starting to sync files, you must link an account in the **Synchronize** sub-menu.
 
 ## Open a file
-# Automation Tools]{#automation-tools}
+# Automation Tools {#automation-tools}
 You can open a file from **Google Drive**, **Dropbox** or **GitHub** by opening the **Synchronize** sub-menu and clicking **Open from**. Once opened in the workspace, any modification in the file will be automatically synced.
 
 ## Save a file
